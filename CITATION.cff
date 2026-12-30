@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Please cite this software when using its proofs or finite examples."
+title: "Pinned distances in general position with a centered circle cap"
+type: software
+authors:
+  - family-names: Martini
+    given-names: Nicolas Fernando
+    email: nmartini.dev@gmail.com
+version: 0.1.0
+date-released: 2026-12-30
+license: Apache-2.0
+repository-code: "https://github.com/rolottr/erdos-654-distinct-distances-circle-free"

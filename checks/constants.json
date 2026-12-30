@@ -1,0 +1,11 @@
+{
+  "script": "verify.py",
+  "script_sha256": "2d2fd3c951a6219c9b894cb8aa081656aa6bcc6e4d568457f286f3e73583191d",
+  "constants": {
+    "ratios": "744",
+    "apfree": "277",
+    "eligible": "2446",
+    "types": "22",
+    "kites": "474"
+  }
+}

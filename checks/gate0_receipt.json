@@ -1,0 +1,15 @@
+{
+  "execution_host": "local",
+  "exit_code": 0,
+  "mem_limit": "2G",
+  "script": "verify.py",
+  "script_sha256": "2d2fd3c951a6219c9b894cb8aa081656aa6bcc6e4d568457f286f3e73583191d",
+  "status": "pass",
+  "stdout_bytes": 757,
+  "stdout_sha256": "ebbd218e83c3244501332f5af0bd569eb2aeb73af0be730ff5088b4a406fc80f",
+  "stdout_tail": "bending, cubic perturbation, spiral and both thinning tests OK\nsample scale at k=1, cubic rounding factor 16 * 2^3 = 128.000000\nuncapped ordered witnesses 5632\n[[[1, 0, 0, 0], 16], [[2, 0, 0, 0], 120], [[3, 0, 0, 0], 368], [[3, 1, 0, 0], 148], [[4, 0, 0, 0], 272], [[4, 0, 1, 0], 100], [[4, 0, 2, 1], 2], [[4, 1, 0, 0], 360], [[4, 2, 0, 0], 336], [[5, 0, 0, 0], 8], [[5, 0, 1, 0], 88], [[5, 1, 0, 0], 72], [[5, 1, 1, 0], 80], [[5, 1, 2, 0], 48], [[5, 2, 0, 0], 88], [[5, 2, 1, 0], 120], [[5, 3, 0, 0], 136], [[5, 4, 0, 0], 48], [[6, 0, 4, 1], 8], [[6, 2, 2, 0], 12], [[6, 3, 1, 0], 8], [[6, 4, 2, 1], 8]]\nsample fraction for k=10: 2/10 = 0.200000, margin vs 1 = 0.800000\n{\"apfree\": \"277\", \"eligible\": \"2446\", \"kites\": \"474\", \"ratios\": \"744\", \"types\": \"22\"}\n",
+  "stdout_truncated": false,
+  "timed_out": false,
+  "timeout_seconds": 10.0,
+  "wall_seconds": 1.722
+}

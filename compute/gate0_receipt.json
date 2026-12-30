@@ -1,0 +1,15 @@
+{
+  "execution_host": "local",
+  "exit_code": 0,
+  "mem_limit": "2G",
+  "script": "verify_654_compute.py",
+  "script_sha256": "b7f98a2f423f0e97d543d791192f21991041393d946c19c26072e69f855b93b9",
+  "status": "pass",
+  "stdout_bytes": 1228,
+  "stdout_sha256": "823f6cb2ec713429a8c265f96be2cec2d8ec29186576be539fbfbd5c9b114cb7",
+  "stdout_tail": "=== ERDOS #654 COMPUTE EXACT GATE-0 VERIFICATION ===\nFe26 (m=10, n=40): T=434 max_d=29 col3=2280 conc4=0 maxC=2\nB8 symbolic identities verified: 8/8\nB8    (n= 8): T=  24 (T/n^2=0.3750) min_t= 3 L1=  24 L2=0 eq=  8 M+=  32 (exp=1.66667) col3=0 conc4=0 maxC=2\nB8xB3 (n=24): T= 168 (T/n^2=0.2917) min_t= 7 L1= 168 L2=0 eq= 56 M+= 192 col3=0 conc4=0 maxC=2\nB24   (n=24): T= 171 (T/n^2=0.2969) min_t= 6 L1= 171 L2=0 eq= 57 M+= 195 (exp=1.65919) col3=0 conc4=0 maxC=2\nB8^2  (n=64): T= 960 (T/n^2=0.2344) min_t=15 L1= 960 L2=0 eq=320 M+=1024 col3=0 conc4=0 maxC=2\nA1    (n= 3): T=   3 min_t= 1 L1=   3 L2=0 eq=  1 col3=0 conc4=0 maxC=2\nA2    (n= 9): T=  27 min_t= 3 L1=  27 L2=0 eq=  9 col3=0 conc4=0 maxC=2\nA3    (n=27): T= 192 (T/n^2=0.2634) min_t= 7 L1= 192 L2=0 eq= 63 (exp=1.63093) col3=0 conc4=0 maxC=2\nR1    (n= 4): T=   8 min_t= 1 L1=   4 L2= 2 eq=  2 col3=0 conc4=0 maxC=3\nR2    (n=16): T= 104 min_t= 3 L1=  64 L2=20 eq= 28 col3=0 conc4=0 maxC=3\nR3    (n=64): T=1088 min_t= 7 L1= 784 L2=152 eq=312 (exp=1.66096) col3=0 conc4=0 maxC=3\n1-step bisector witnesses: B8 |S|=5/8 (min_cov=2), A3 |S|=12/27 (min_cov=2), B8^2 |S|=24/64 (min_cov=2)\nSTS(7) Fano exact Q(zeta) max_nullity = 1 across all 128 orientations\nALL_CHECKS_PASSED\n",
+  "stdout_truncated": false,
+  "timed_out": false,
+  "timeout_seconds": 10.0,
+  "wall_seconds": 0.618
+}
